@@ -17,8 +17,7 @@ let boolean: boolean = anyVar;
         return rta.data
     }
     const products = await getProducts();
-    console.log(products.data)
-    return promise;
+    return products;
 }
 const rta = await delay(2000);
 })();
