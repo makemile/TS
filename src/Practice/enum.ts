@@ -1,15 +1,15 @@
-enum Roles {
+export enum Roles {
   ADMIN = "admin",
   SELLER = "seller",
   CUSTOMER = "customer",
 }
 
-type User = {
+export type User = {
   userName: string;
   role: Roles;
 };
 
-const nicoUser: User = {
+export const nicoUser: User = {
   userName: "nico",
   role: Roles.CUSTOMER,
 };

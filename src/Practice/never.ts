@@ -12,4 +12,6 @@ function infiniteLoop():never {
 }
 
 //validaciones exhautivas
+//funciones que retornan un error
+
 
