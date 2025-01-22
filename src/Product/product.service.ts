@@ -1,16 +1,8 @@
-import { Product, Sizes } from "./product.model";
+import { Product } from "./product.model";
 
 export const product: Product[] = [];
 
-export const addProduct = (data: {
-  name: string;
-  email: string;
-  password: string;
-  createdAt: Date;
-  title: string;
-  stock: number;
-  size?: Sizes 
-}) => {
+export const addProduct = (data: Product) => {
   product.push(data);
 };
 

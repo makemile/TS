@@ -1,23 +1,18 @@
-import { addProduct, calcStock, product } from "./product.service";
+import { addProduct, calcStock } from "./product.service";
 
 addProduct({
+  id: "1",
   name: "Pro1",
-  createdAt: new Date(1993, 1, 1),
+  title: "hola",
+  createdAt: new Date(),
+  updateAt: new Date(),
   stock: 5,
-  email: "",
-  password: "",
-  title: ""
+  category: {
+    id: "1",
+    name: "Pro1",
+    createdAt: new Date(),
+    updateAt: new Date(),
+  },
+  email: "mkdkd@gmail.com",
+  password: "1131231",
 });
-
-  
-  addProduct({
-    name: "Pro2",
-    createdAt: new Date(1993, 1, 1),
-    stock: 6,
-    size: "XL",
-    email: "",
-    password: "",
-    title: ""
-  });
-
-  const total = calcStock();
