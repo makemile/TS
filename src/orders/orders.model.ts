@@ -1,6 +1,6 @@
-import { BaseModel } from "src/base.model";
-import { Product } from "src/Product/product.model";
-import { User } from "src/user/user.model";
+import { BaseModel } from "../base.model";;
+import { Product } from "../Product/product.model";
+import { User } from "../user/user.model";
 
 
 export interface Order extends BaseModel {

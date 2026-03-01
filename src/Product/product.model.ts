@@ -1,5 +1,5 @@
-import { Category } from "src/category/category.model";
-import { BaseModel } from "src/base.model";
+import { Category } from "../category/category.model";
+import { BaseModel } from "../base.model";
 
 type Sizes = "S" | "M" | "L" | "XL";
 interface Product extends BaseModel {

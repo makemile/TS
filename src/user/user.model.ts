@@ -1,4 +1,4 @@
-import { BaseModel } from "src/base.model";
+import { BaseModel } from "../base.model";;
 
 export enum Roles {
     ADMIN = "admin",

@@ -2,7 +2,7 @@ import axios from "axios";
 import { Product } from "./Product/product.model";
 
 let anyVar: unknown = 12;
-let boolean: boolean = anyVar;
+let boolean: boolean = anyVar as boolean;
 (async() => {
 
     async function delay(time:number){
